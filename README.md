@@ -69,8 +69,32 @@ Open the [GEE script](google_earth_engine/Mumbai_Climate_Risk_Analysis.js) in th
 
 Open [`qgis/Mumbai_Integrated_Climate_Risk.qgz`](qgis/Mumbai_Integrated_Climate_Risk.qgz) in a compatible QGIS installation. The original five layouts and 17 layer entries are retained, with repository-relative sources. The former temporary Zonal Statistics layer points to its schema-equivalent saved validated-temperature layer. The final GeoPackage uses EPSG:4326; the project uses EPSG:32643. Follow [QGIS notes](qgis/README.md) for the local opening test and phase sequence.
 
-## Sources, limitations and publication
+## Data Sources, Limitations and Reproducibility
 
-See [data sources](data/README.md) and [outstanding files](docs/Outstanding_Files.md). The recovered GEE script is included and syntax-checked; Earth Engine execution is not independently verified. All saved QGIS file dependencies are included. File-path and numerical checks pass; live QGIS opening, upstream geospatial reruns, original manual temperature preparation, and GEE execution remain to be verified. Historical vulnerability data are not current measurements; LST is not air temperature; terrain susceptibility is not a flood probability; population density is not a count of exposed individuals. Sensitivity intervals are scenario ranges, not confidence intervals. The score is a relative screening index.
+The project integrates satellite remote sensing, geospatial analysis and statistical modelling to assess relative climate risk across Mumbai's 24 administrative wards.
 
-This is a group academic project. Keep the repository private until collaborators agree, academic submission requirements are satisfied, and third-party data/visual redistribution rights and attributions are verified. No software or data licence is asserted here. Do not commit credentials, private local paths, lecture slides or the final presentation. The optional report is ignored by default pending review.
+Detailed dataset references, processing workflows and validation results are provided in the data documentation and validation report.
+
+## Methodological Limitations
+
+Land surface temperature (LST) does not directly represent air temperature or human thermal exposure.
+
+Terrain-based flood susceptibility does not represent flood probability or inundation depth.
+
+Population density serves as a proxy for exposure.
+
+Social vulnerability indicators are based on historical census data.
+
+Sensitivity analysis evaluates ranking robustness under alternative modelling assumptions.
+
+The integrated climate risk score is a relative screening index rather than a prediction of actual climate-related losses.
+
+## Reproducibility
+
+The repository includes Google Earth Engine source code, QGIS project files, spatial datasets, processing scripts and a validated Python notebook. Numerical consistency and file dependencies have been checked. Independent execution of the complete GEE and QGIS workflows remains to be verified.
+
+## Academic Context and Data Attribution
+
+This project was developed collaboratively as part of the Climate Change and Risk Management module at ECE Paris, MSc Sustainable Energy Futures.
+
+Third-party datasets remain subject to their respective licensing and attribution requirements. Public redistribution is subject to applicable permissions.
