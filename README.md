@@ -27,8 +27,8 @@ Ward L (Kurla and nearby neighbourhoods) ranks first under all five scenarios. H
 
 The implemented additive model is:
 
-- `H = (Heat_Score + Flood_Score) / 2`
-- `R = (H + Exposure_Score + Vulnerability_Score) / 3`
+- `Hazard (H) = (Heat_Score + Flood_Score) / 2`
+- `Risk (R) = (Hazard + Exposure_Score + Vulnerability_Score) / 3`
 
 Heat and flood scores are min–max normalised across wards. Population exposure represents relative population density. Historical vulnerability combines normalised child share, non-literacy (age 7+) and settlement population share using 2011 indicators. Four rank-based classes each contain six wards. The sensitivity scenarios are baseline, alternative settlement source, heat 70%, flood 70%, and combined hazard 50% (with exposure and vulnerability 25% each).
 
