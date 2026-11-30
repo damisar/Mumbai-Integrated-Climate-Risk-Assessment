@@ -44,7 +44,8 @@ def run_population_exposure():
     require(len(set(names)) == 24 and all(names), 'Ward names are missing or duplicated.')
     source_path = Path(source.source().split('|')[0])
     filename = 'Mumbai_Population_2025.tif'
-    candidates = [source_path.parent / filename,
+    candidates = [source_path.parent / "rasters" / filename,
+                  source_path.parent / filename,
                   source_path.parent / 'Final Project' / filename,
                   Path.home() / 'Downloads' / filename]
     if '__file__' in globals():

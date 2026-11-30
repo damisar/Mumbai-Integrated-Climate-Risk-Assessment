@@ -45,6 +45,8 @@ def run_flood_assessment():
             raster = loaded[0]
         else:
             local = folder / filename
+            if not local.is_file() and (folder / "rasters" / filename).is_file():
+                local = folder / "rasters" / filename
             if not local.is_file():
                 chosen, _ = QFileDialog.getOpenFileName(
                     iface.mainWindow(), 'Select ' + filename, str(folder), 'GeoTIFF (*.tif *.tiff)')
